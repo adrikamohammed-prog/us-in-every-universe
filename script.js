@@ -118,7 +118,7 @@ cyberpunk: {
     title: "Cyberpunk: Edgerunners",
     subtitle: "Somewhere beneath the neon lights...",
    description: "Night City is a place where everyone's chasing something, everything moves ridiculously fast, and nobody really knows what tomorrow will look like. But even in a city like that, there are still moments and people worth holding onto.",
-    reason: "i don't think either of us has to have everything figured out right now. i just want us to enjoy what we have, make memories, and not let worrying about the future take away from the present.",
+    reason: "The moon is beautiful, isn't it?",
     question: "If you could change one thing about the ending of Edgerunners, what would it be? And do you think David could've had a different future?"
 },
 harrypotter: {
