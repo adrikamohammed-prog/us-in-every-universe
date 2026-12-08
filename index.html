@@ -1,0 +1,924 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090817">
+
+    <title>Us in Every Universe ✦</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="star-background" id="starBackground"></div>
+    <div class="universe-particles" id="universeParticles"></div>
+
+
+<main id="app">
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                ✦ A LITTLE MULTIVERSE MADE FOR TWO ✦
+            </p>
+
+            <div class="moon">☾</div>
+
+            <h1>
+                Us in Every
+                <span>Universe.</span>
+            </h1>
+
+            <p class="hero-description">
+                Different worlds, different stories,
+                but somehow, it's always us.
+            </p>
+
+            <button class="enter-button" id="enterButton">
+                <span>Enter our multiverse</span>
+                <span class="button-star">✧</span>
+            </button>
+
+            <p class="hero-footer">
+                MADE WITH A LITTLE BIT OF MAGIC ♡
+            </p>
+
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SCROLL TO EXPLORE</span>
+            <span>↓</span>
+        </div>
+
+    </section>
+
+    <!-- MULTIVERSE EXPLORER -->
+
+    <section class="universe-section" id="universes">
+
+        <div class="universe-heading">
+            <p class="eyebrow">✦ BEYOND OUR LITTLE WORLD ✦</p>
+
+            <h2>Somewhere in the <span>multiverse...</span></h2>
+
+            <p>
+                Fifteen different worlds. Fifteen different stories.
+                Imagine all the versions of us waiting to be discovered.
+            </p>
+        </div>
+
+        <div class="universe-grid">
+
+            <button class="universe-card" data-universe="tangled">
+                <span>01</span>
+                <h3>Tangled</h3>
+                <p>A little fairytale of our own</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="howls">
+                <span>02</span>
+                <h3>Howl's Moving Castle</h3>
+                <p>A world full of magic</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="spiderverse">
+                <span>03</span>
+                <h3>Spider-Verse</h3>
+                <p>Across different dimensions</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="aot">
+                <span>04</span>
+                <h3>Attack on Titan</h3>
+                <p>A world beyond the walls</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="bleach">
+                <span>05</span>
+                <h3>Bleach</h3>
+                <p>Another world to explore</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="cyberpunk">
+                <span>06</span>
+                <h3>Cyberpunk: Edgerunners</h3>
+                <p>Somewhere in Night City</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="harrypotter">
+                <span>07</span>
+                <h3>Harry Potter</h3>
+                <p>A little Hogwarts magic</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="wall-e">
+                <span>08</span>
+                <h3>WALL-E</h3>
+                <p>A little story among the stars</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="avatar">
+                <span>09</span>
+                <h3>Avatar</h3>
+                <p>Somewhere on Pandora</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="yourname">
+                <span>10</span>
+                <h3>Your Name</h3>
+                <p>Under the same sky</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="littleprince">
+                <span>11</span>
+                <h3>The Little Prince</h3>
+                <p>Somewhere among the stars</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="demonslayer">
+                <span>12</span>
+                <h3>Demon Slayer</h3>
+                <p>A world of adventures</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="jujutsu">
+                <span>13</span>
+                <h3>Jujutsu Kaisen</h3>
+                <p>Our own little adventure</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="yourlie">
+                <span>14</span>
+                <h3>Your Lie in April</h3>
+                <p>A story told through music</p>
+                <b>✧</b>
+            </button>
+
+            <button class="universe-card" data-universe="starwars">
+                <span>15</span>
+                <h3>Star Wars</h3>
+                <p>Somewhere in a galaxy far away</p>
+                <b>✧</b>
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- OPEN WHEN YOU MISS ME -->
+<section class="miss-me-section" id="missMe">
+    <div class="miss-me-content">
+        <p class="section-eyebrow">A LITTLE PIECE OF ME</p>
+
+        <h2>Open When You<br>Miss Me.</h2>
+
+        <p class="miss-me-subtitle">
+            For the moments when I can't be right there with you.
+        </p>
+
+        <button class="letter-envelope" id="openLetter" aria-label="Open your letter">
+            <span class="envelope-glow"></span>
+            <span class="envelope-icon">💌</span>
+            <span class="envelope-hint">A letter, just for you</span>
+            <span class="envelope-seal">♡</span>
+        </button>
+
+        <p class="miss-me-note">P.S. You better actually read it.</p>
+    </div>
+
+    <div class="letter-overlay" id="letterOverlay">
+        <div class="letter-paper">
+            <button class="letter-close" id="closeLetter" aria-label="Close letter">×</button>
+
+            
+<p class="letter-date">A LITTLE REMINDER OF US ♡</p>
+
+<div class="couple-photo-frame">
+    <img
+        src="us-together.jpg"
+        alt="A photo of us together"
+        class="couple-photo"
+    >
+    <p class="photo-caption">one of my favorite people ♡</p>
+</div>
+
+<h3>Hey baby.</h3>
+
+<div class="letter-message">
+    <p>
+        I don't think you realize how happy the little things
+        with you make me. Even the most ordinary moments
+        feel a little less ordinary when you're in them.
+    </p>
+
+    <p>
+        I wish I could keep every moment with you somewhere,
+        just so I could go back to them whenever I miss you.
+        I guess that's what pictures are for.
+    </p>
+
+    <p>
+        I know I don't always have the perfect words to explain
+        how much you mean to me, but I hope you never have to
+        question how special you are to me.
+    </p>
+
+    <p>
+        So whenever you miss me, come back here.
+        Look at this picture, remember us, and know that
+        I'm probably missing you just as much.
+    </p>
+
+    <p class="letter-signature">
+        love you lots,<br>
+        your girl ♡
+    </p>
+</div>
+</section>
+
+<!-- NINE MONTH ANNIVERSARY LETTER -->
+<section class="anniversary-section" id="anniversary">
+    <div class="anniversary-content">
+        <p class="section-eyebrow">A DAY WORTH CELEBRATING</p>
+
+        <h2>Nine Months<br>of You & Me.</h2>
+
+        <p class="anniversary-subtitle">
+            A little something I've been wanting you to read.
+        </p>
+
+        <button class="anniversary-envelope" id="openAnniversary">
+            <span class="anniversary-heart">♡</span>
+            <span class="anniversary-envelope-icon">💌</span>
+            <span>For our nine months</span>
+            <span class="anniversary-open-hint">Open your letter ✧</span>
+        </button>
+    </div>
+
+    <div class="anniversary-overlay" id="anniversaryOverlay">
+        <article class="anniversary-paper">
+            <button class="anniversary-close" id="closeAnniversary"
+                aria-label="Close anniversary letter">×</button>
+
+            <p class="anniversary-date">NINE MONTHS WITH YOU ♡</p>
+
+            <div class="anniversary-photo-frame">
+                <img src="us-together.jpg"
+                    alt="A photograph of us together">
+                <p>one of my favorite people ♡</p>
+            </div>
+
+            <h3>To my favorite person, ♡</h3>
+
+            <div class="anniversary-letter">
+
+                <p class="anniversary-quote">
+                    “In a room full of art, I'd still stare at you.”
+                </p>
+
+                <p>
+                    I don't think you understand how easily my attention
+                    finds its way back to you. Out of all the things
+                    happening around me, somehow, there's always something
+                    about you that I find myself looking for. Maybe it's
+                    the way you smile, the little expressions you make,
+                    or just the comfort of knowing you're right there.
+                    I don't think I'll ever get tired of looking at you.
+                </p>
+
+                <p>
+                    Sometimes I think about how someone can go from being
+                    a complete stranger to becoming someone whose presence
+                    feels so familiar. If someone had told me nine months
+                    ago that we'd end up here, with all these memories
+                    and little pieces of each other, I don't think
+                    I would've believed them.
+                </p>
+
+                <p class="anniversary-quote">
+                    “You are my favorite 'what if' turned into 'thank god'.”
+                </p>
+
+                <p>
+                    And I'm so glad that whatever brought us into each
+                    other's lives actually happened. Out of all the people
+                    we could've crossed paths with, somehow it was you
+                    and me. I still find that thought a little crazy.
+                </p>
+
+                <p>
+                    I wish I could explain how much I love the little
+                    pieces of life I've gotten to experience with you.
+                    Our second sleepover, getting to spend an entire day
+                    together, watching my favorite horror movie with you,
+                    and even the most ridiculous little moments that I
+                    never would've expected to become memories. I mean,
+                    who knew brushing my teeth with my finger would make
+                    it into an anniversary letter? 😭
+                </p>
+
+                <p>
+                    But I think that's what makes these moments so lovely
+                    to me. They don't have to be perfect or extraordinary.
+                    They're ours, and that's enough to make them mean something.
+                </p>
+
+                <p class="anniversary-quote">
+                    “Home is not a place; it's a person.”
+                </p>
+
+                <p>
+                    I think there's a certain kind of comfort in being
+                    around someone and not feeling like you have to turn
+                    every second into something memorable. You can just
+                    exist, laugh about something stupid, talk about
+                    absolutely nothing, or sit together without needing
+                    a reason. And somehow, those are the moments I wish
+                    I could keep a little longer.
+                </p>
+
+                <p class="anniversary-quote">
+                    “You are the poem I never knew how to write.”
+                </p>
+
+                <p>
+                    Maybe that's why I find it so difficult to put
+                    everything I feel into words. There are things about
+                    you that I notice but don't always say. Little moments
+                    that stay in my head longer than you'd expect.
+                    Feelings that are easier to experience than explain.
+                </p>
+
+                <p>
+                    And if I could put every little thought, every smile,
+                    every memory, and every version of you that I've come
+                    to know into words, I think I'd still run out of pages.
+                </p>
+
+                <p>
+                    So, here's to nine months of us. To the memories
+                    we've already made, the ones that still make me smile,
+                    and all the little moments waiting somewhere ahead of us.
+                </p>
+
+                <p>
+                    I hope you know how lovely it is to be able to say
+                    that I've had you in my life for these past nine months.
+                    And I hope that whenever you come back to this letter,
+                    you remember just how much you are cherished.
+                </p>
+
+                <p class="anniversary-ending">
+                    Happy nine months, my love.<br><br>
+                    I love you more than I could ever fit into these pages.
+                </p>
+
+                <p class="anniversary-signature">
+                    Always yours,<br>
+                    your girl ♡
+                </p>
+
+                <div class="anniversary-final-heart">♡</div>
+            </div>
+        </article>
+    </div>
+</section>
+
+
+<section class="keepsake-section" id="keepsakes">
+    <div class="keepsake-content">
+        <p class="section-eyebrow">THE LITTLE DETAILS</p>
+        <h2>A Little Universe<br>of You.</h2>
+        <p class="keepsake-subtitle">
+            All the little things that make you, you.
+        </p>
+
+        <div class="keepsake-category">
+            <p class="keepsake-category-label">01 — THE LITTLE THINGS</p>
+            <div class="keepsake-grid">
+
+                <button class="keepsake-card" data-keepsake="skyblue">
+                    <span class="keepsake-icon">🩵</span>
+                    <span>Sky Blue</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="orchids">
+                    <img class="keepsake-image" src="orchids.webp" alt="Orchids">
+                    <span>Orchids</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="lavender">
+                    <img class="keepsake-image" src="lavender.png" alt="Lavender">
+                    <span>Lavender</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="spiderlilies">
+                    <img class="keepsake-image" src="spiderlilies.png" alt="Spider lilies">
+                    <span>Spider Lilies</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="redpanda">
+                    <img class="keepsake-image" src="redpanda.png" alt="Red panda">
+                    <span>Red Pandas</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="gummies">
+                    <img class="keepsake-image" src="gummies.png" alt="Gummies">
+                    <span>Gummies</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="warheads">
+                    <img class="keepsake-image" src="warheads.jpg" alt="Warheads sour candy">
+                    <span>Warheads</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="gatorade">
+                    <img class="keepsake-image" src="gatorade.png" alt="Gatorade">
+                    <span>Gatorade</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="pinkredbull">
+                    <img class="keepsake-image" src="redbull.png" alt="Pink Red Bull">
+                    <span>Pink Red Bull</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="cheezits">
+                    <img class="keepsake-image" src="cheezits.png" alt="Cheez-Its">
+                    <span>Cheez-Its</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="hotcheetos">
+                    <img class="keepsake-image" src="hotcheetosfries.webp" alt="Hot Cheetos Fries">
+                    <span>Hot Cheetos Fries</span>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="keepsake-category">
+            <p class="keepsake-category-label">02 — HIS ANIME UNIVERSE</p>
+            <div class="keepsake-grid">
+
+                <button class="keepsake-card" data-keepsake="aot">
+                    <img class="keepsake-image" src="attackontitan.png" alt="Attack on Titan">
+                    <span>Attack on Titan</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="erwin">
+                    <img class="keepsake-image" src="erwinsmith.png" alt="Erwin Smith">
+                    <span>Erwin Smith</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="jjk">
+                    <img class="keepsake-image" src="jujutsukaisan.png" alt="Jujutsu Kaisen">
+                    <span>Jujutsu Kaisen</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="demonslayer">
+                    <img class="keepsake-image" src="demonslayer.png" alt="Demon Slayer">
+                    <span>Demon Slayer</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="bleach">
+                    <img class="keepsake-image" src="bleach.png" alt="Bleach">
+                    <span>Bleach</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="rayquaza">
+                    <img class="keepsake-image" src="rayquazza.png" alt="Rayquaza">
+                    <span>Rayquaza</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="yourname">
+                    <img class="keepsake-image" src="yourname.png" alt="Your Name">
+                    <span>Your Name</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="shinkai">
+                    <img class="keepsake-image" src="makotoshinkai.webp" alt="Makoto Shinkai">
+                    <span>Makoto Shinkai</span>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="keepsake-category">
+            <p class="keepsake-category-label">03 — THE SOUNDTRACK</p>
+            <div class="keepsake-grid">
+
+                <button class="keepsake-card" data-keepsake="partynextdoor">
+                    <img class="keepsake-image" src="pnd.png" alt="PARTYNEXTDOOR">
+                    <span>PARTYNEXTDOOR</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="drake">
+                    <img class="keepsake-image" src="drake.jpg" alt="Drake">
+                    <span>Drake</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="weeknd">
+                    <img class="keepsake-image" src="theweeknd.png" alt="The Weeknd">
+                    <span>The Weeknd</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="dontoliver">
+                    <img class="keepsake-image" src="dontoliver.jpg" alt="Don Toliver">
+                    <span>Don Toliver</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="ysl">
+                    <img class="keepsake-image" src="yslmyself.png" alt="YSL MYSLF">
+                    <span>YSL MYSLF</span>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="keepsake-category">
+            <p class="keepsake-category-label">04 — HIS OTHER WORLDS</p>
+            <div class="keepsake-grid">
+
+                <button class="keepsake-card" data-keepsake="cyberpunk">
+                    <img class="keepsake-image" src="cyberpunk.png" alt="Cyberpunk">
+                    <span>Cyberpunk</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="destiny">
+                    <img class="keepsake-image" src="destiny2.png" alt="Destiny 2">
+                    <span>Destiny 2</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="marvelrivals">
+                    <img class="keepsake-image" src="marvelrivals.webp" alt="Marvel Rivals">
+                    <span>Marvel Rivals</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="rushhour">
+                    <img class="keepsake-image" src="rushhour.jpg" alt="Rush Hour">
+                    <span>Rush Hour</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="tacobell">
+                    <img class="keepsake-image" src="tacobell.png" alt="Taco Bell">
+                    <span>Taco Bell</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="bajablast">
+                    <img class="keepsake-image" src="bajablast.png" alt="Baja Blast">
+                    <span>Baja Blast</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="mclaren">
+                    <img class="keepsake-image" src="mclarenp1.png" alt="McLaren P1">
+                    <span>McLaren P1</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="norway">
+                    <img class="keepsake-image" src="norway.png" alt="Norway">
+                    <span>Norway</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="doctor">
+                    <img class="keepsake-image" src="doctor.png" alt="Doctor">
+                    <span>Future Doctor</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="blacksuit">
+                    <img class="keepsake-image" src="blacksuit.png" alt="Black suit">
+                    <span>Black Suits</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="november">
+                    <img class="keepsake-image" src="november.png" alt="November">
+                    <span>November</span>
+                </button>
+
+                <button class="keepsake-card" data-keepsake="scorpio">
+                    <img class="keepsake-image" src="scorpio.png" alt="Scorpio">
+                    <span>Scorpio</span>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="keepsake-popup" id="keepsakePopup">
+            <div class="keepsake-popup-content">
+                <button class="keepsake-popup-close" id="closeKeepsake">×</button>
+                <span class="keepsake-popup-icon" id="keepsakePopupIcon">♡</span>
+                <p class="keepsake-popup-label">A LITTLE THOUGHT FOR YOU</p>
+                <h3 id="keepsakePopupTitle">Something about you</h3>
+                <p id="keepsakePopupMessage"></p>
+                <span class="keepsake-popup-heart">♡</span>
+            </div>
+        </div>
+
+        <p class="keepsake-footer">
+            I pay attention to the little things. Especially yours. ♡
+        </p>
+    </div>
+</section>
+<!-- SECRET LITTLE SURPRISE -->
+<div class="secret-star" id="secretStar">
+    ✦
+</div>
+
+<div class="secret-message" id="secretMessage">
+    <div class="secret-message-content">
+        <button class="secret-close" id="closeSecret">×</button>
+        <span>♡</span>
+        <p>A LITTLE SECRET</p>
+    
+        <p>I hope you know how much you mean to me. Alsooo, I have a little something for you. It's nothing too crazy, just a small gift I picked out for you. I hope you like it. ♡</p>
+        <span>♡</span>
+    </div>
+</div>
+
+
+
+
+    <!-- UNIVERSE STORY WINDOW -->
+
+    <section class="story-overlay" id="storyOverlay">
+
+        <div class="story-window">
+
+            <button class="close-story" id="closeStory">
+                ✕
+            </button>
+
+            
+<div class="story-image" id="storyImage">
+    <div class="portal-intro" id="portalIntro">
+    <div class="portal-glow"></div>
+    <div class="portal-ring portal-ring-one"></div>
+    <div class="portal-ring portal-ring-two"></div>
+    <div class="portal-ring portal-ring-three"></div>
+
+    <div class="portal-center">
+        <span class="portal-stars">✦ · ✧ · ✦</span>
+        <p>ANOTHER UNIVERSE AWAITS</p>
+        <span class="portal-hint">Step inside...</span>
+    </div>
+</div>
+<div class="universe-scene tangled-scene" id="tangledScene">
+    <iframe
+        
+       
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen
+    ></iframe>
+</div>
+    <div class="lantern-field">
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+        <span class="lantern"></span>
+    </div>
+    <img
+    src="tangled-tower.png"
+    alt="Rapunzel's tower"
+    class="tangled-tower-image"
+/>
+<img
+    src="spider-verse-portal.jpg"
+    alt="Miles Morales in the multiverse"
+    class="spider-verse-image"
+/>
+<img
+    src="bleach-ichigo.jpg"
+    alt="Ichigo Kurosaki from Bleach"
+    class="bleach-image"
+/>
+<img
+    src="cyberpunk-night-city.jpg"
+    alt="David and Lucy overlooking Night City"
+    class="cyberpunk-image"
+/>
+<button class="cyberpunk-moon" id="cyberpunkMoon" aria-label="Open our dream list">
+    ☾
+</button>
+<img
+    src="hogwarts-arrival.jpg"
+    alt="The first arrival at Hogwarts"
+    class="hogwarts-image"
+/>
+<img
+    src="walle-moonlight.jpg"
+    alt="WALL-E and EVE beneath the moon"
+    class="walle-image"
+/>
+<img
+    src="avatar-pandora.jpg"
+    alt="Jake and Neytiri in Pandora's glowing forest"
+    class="avatar-image"
+/>
+<img
+    src="your-name-twilight.jpg"
+    alt="Taki and Mitsuha at twilight"
+    class="yourname-image"
+/>
+<img
+    src="little-prince-stars.jpg"
+    alt="The Little Prince beneath a starry sky"
+    class="little-prince-image"
+/>
+<img
+    src="akaza-koyuki.jpg"
+    alt="Akaza looking up at Koyuki"
+    class="demon-slayer-image"
+/>
+<img
+    src="yuta-rika-promise.jpg"
+    alt="Yuta and Rika making a childhood promise"
+    class="jujutsu-image"
+/>
+<img
+    src="your-lie-in-april.jpg"
+    alt="Kousei playing piano and Kaori playing violin"
+    class="your-lie-in-april-image"
+/>
+<img
+    src="anakin-padme-sunset.jpg"
+    alt="Anakin and Padmé beneath the sunset sky"
+    class="star-wars-image"
+/>
+<img
+    src="attack-on-titan.jpg"
+    alt="Survey Corps overlooking the city"
+    class="attack-on-titan-image"
+/>
+<img
+    src="howls-castle.webp"
+    alt="Howl's Moving Castle"
+    class="howls-castle-image"
+/>
+    <span class="story-number" id="storyNumber">
+        UNIVERSE 01
+    </span>
+
+</div>
+<!-- CYBERPUNK DREAM JOURNAL -->
+<div class="dream-popup" id="dreamPopup">
+    <div class="dream-popup-content">
+
+        <button class="dream-popup-close" id="closeDreamPopup">×</button>
+
+        <span class="dream-moon">☾</span>
+
+        <p class="dream-eyebrow">A LITTLE WISH LIST</p>
+
+        <h2>Dreams I Want to Live With You</h2>
+
+        <p class="dream-intro">
+            Lucy had dreams, and David tried to make them come true.
+            <br><br>
+            So I guess I have a few dreams of my own that I'd like you
+            to make come true. ♡
+        </p>
+
+        <div class="dream-list">
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Sit on a Ferris wheel and kiss at the very highest point.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Lie under the stars somewhere far away from the city and try to recognize constellations.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Watch fireworks together, with me probably being more distracted by you than the actual fireworks.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Dance with you in the rain, even if we look ridiculous.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Watch the sunrise together after staying up all night talking.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox" checked>
+                <span>Go on a late-night drive with our favorite songs playing. ♡</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Have a little picnic under the cherry blossoms.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Visit a pretty place neither of us has ever been to and explore it together.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Take a spontaneous trip somewhere just because we can.</span>
+            </label>
+
+            <label class="dream-item">
+                <input type="checkbox">
+                <span>Recreate a romantic movie scene together, even if we completely mess it up.</span>
+            </label>
+
+        </div>
+
+        <p class="dream-ending">
+            I want the little things, the spontaneous adventures,
+            the movie-like moments, and all the memories we haven't made yet.
+            <br><br>
+            Maybe one day, we'll get to cross every single one off,
+            one by one. ♡
+        </p>
+
+    </div>
+</div>
+
+            <div class="story-content">
+
+                <p class="eyebrow" id="storyEyebrow">
+                    ✦ ANOTHER VERSION OF US ✦
+                </p>
+
+                <h2 id="storyTitle">
+                    Tangled
+                </h2>
+
+                <p class="story-subtitle" id="storySubtitle">
+                    Somewhere beyond the lanterns...
+                </p>
+
+                <div class="story-divider">✧</div>
+
+                <h3>Our story in this universe</h3>
+
+                <p id="storyDescription">
+                    Our little alternate universe story goes here.
+                </p>
+
+                <div class="why-box">
+                    <p class="why-heading">A LITTLE SOMETHING FOR YOU</p>
+
+                    <p id="storyReason">
+                        <div class="question-section">
+    <p class="question-label">ONE THING I WANNA KNOW</p>
+    <p id="storyQuestion"></p>
+
+    <textarea
+        id="universeAnswer"
+        placeholder="Tell me what you're thinking..."
+        maxlength="3000"
+    ></textarea>
+
+    <button id="saveAnswer">Send my answer ♡</button>
+    <p id="answerStatus"></p>
+</div>
+                        Mwah
+                    </p>
+                </div>
+
+                <button class="back-button" id="backToUniverses">
+                    ← Back to our universes
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
